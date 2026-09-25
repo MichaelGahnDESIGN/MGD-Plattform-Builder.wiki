@@ -6,10 +6,16 @@
 * [[02-Schnellstart]]
 * [[03-Projektprofil-und-Konfiguration]]
 
+**AI-CMS (0.5.1)**
+* [[23-AI-CMS-Pflichtfunktionen]]
+* [[24-Briefing-Templates-und-Empfehlungen]]
+
 **Werkzeuge**
 * [[18-CLI-Validator-und-Automatisierung]]
 * [[19-Referenzimplementierungen-und-Demos]]
 * [[20-PHP-MariaDB-Referenzplattform]]
+* [[21-Migrationen-I18n-Agenten-und-Jobs]]
+* [[22-Translation-Review-Agenten-Historie-und-Idempotente-Jobs]]
 
 **Architektur**
 * [[04-Architektur]]

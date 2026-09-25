@@ -29,6 +29,11 @@ Projekt-Plattform-System/
 │   └── capabilities.yml
 ├── reference/
 │   ├── php-mariadb/
+│   │   ├── database/migrations/
+│   │   ├── public/
+│   │   ├── scripts/
+│   │   ├── src/Core/
+│   │   └── tests/
 │   └── backoffice-demo/
 ├── platform/
 │   ├── SKILL.md
@@ -151,6 +156,25 @@ Die englischsprachige Tiefendokumentation unter `WIKI/` enthält unter anderem:
 
 ## Versionierung
 
+Aktuelle Version: **0.5.1 Pre-Alpha**. Die Nummer steht zentral in `version.json` und wird mit `mgd-platform version --sync` nach `VERSION` und `package.json` übertragen. Release Notes stehen in `release-notes.json`, Details unter [[23-AI-CMS-Pflichtfunktionen]].
+
+Neue Dateien und Ordner ab 0.5.1:
+
+```text
+version.json                     Versionsnummer + Status
+release-notes.json               Release Notes der Foundation
+platform/BRIEFING.md             Ablauf des Agenten-Briefings
+registry/briefing.yml            Briefing-Fragen (maschinenlesbar)
+registry/recommendations.yml     MGD Skills, Tools, Plugins, MGD-DevOS
+schema/version.schema.json
+schema/release-notes.schema.json
+schema/template-manifest.schema.json
+src/lib/mandatory-rules.js       Pflichtfunktionen im Validator
+src/lib/versioning.js, release-notes.js, briefing.js, recommendations.js, templates.js
+templates/php-mysql-starter/     FTP-fähiges CMS mit Light- und Dark-Variante
+WIKI/18-CMS/                     technische Doku der Pflichtfunktionen
+```
+
 Die Foundation befindet sich im frühen Entwicklungsstadium. Vor 1.0 können sich Schemas und Empfehlungen ändern. Adoptierende Projekte sollen die verwendete Foundation-Version im Projektprofil dokumentieren und Updates bewusst übernehmen.
 
 Weiter: [[14-Governance-Dokumentation-und-Releases]]
@@ -162,3 +186,21 @@ Die komplette Bedienung der ausführbaren Foundation ist unter [[18-CLI-Validato
 ## Referenzimplementierungen
 
 Konkrete Architekturbeispiele und das Backoffice-Demo werden unter [[19-Referenzimplementierungen-und-Demos]] erklärt.
+
+
+## Referenzplattform ab 0.5
+
+Die PHP/MariaDB Referenz enthält inzwischen zusätzlich:
+
+```text
+database/migrations/
+database/MIGRATION-POLICY.md
+src/Core/I18n/TranslationRegistry.php
+src/Core/Jobs/JobHandlerRegistry.php
+src/Core/Jobs/Handlers/
+src/Core/Auth/ServicePrincipalManager.php
+scripts/import-translations.php
+scripts/export-translations.php
+```
+
+Die ausführliche Beschreibung steht unter [[22-Translation-Review-Agenten-Historie-und-Idempotente-Jobs]].
