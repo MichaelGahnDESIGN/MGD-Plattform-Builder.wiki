@@ -12,8 +12,6 @@ Diese Dokumentation erklärt die Foundation so, dass Entwickler, Projektverantwo
 
 > **Kurz gesagt:** Das MGD-Plattform-Builder ist eine projektneutrale Grundlage für moderne digitale Plattformen mit Accounts, Rollen, Admin- und Moderatorbereichen, Datenschutz, Sicherheit, Compliance, Backups, Staging, Support, Dokumentation und AI-Agenten.
 
-> **Erstinstallation und Updates:** Hallmark, ECC Core und Superpowers werden aus den offiziellen Quellen mit dem Skill eingerichtet und beim lokalen Skill-Update abgeglichen. Hallmark bleibt optional und verändert bestehende Themes oder Markenrichtlinien niemals ohne ausdrücklichen Auftrag.
-
 ## Wo sollte ich anfangen?
 
 Wenn du das System zum ersten Mal siehst, lies in dieser Reihenfolge:
@@ -121,6 +119,9 @@ Sie ist eine technische und organisatorische Grundlage, die hilft, relevante The
 
 **Du willst Datenbank und Dateien verschlüsselt sichern (Starter-Modul Backup, Cron, FTPS, Restore)?**  
 → [[30-Backup-Modul]]
+
+**Du willst einen Datenschutzbereich, feine Rechte und Rechtsseiten-Entwürfe nur dort, wo das Projekt sie braucht (Skill `datenschutz`)?**  
+→ [[31-Datenschutz-Center-und-Rechtsseiten]]
 
 **Du willst ein bestehendes Projekt migrieren?**  
 → [[13-Migration-bestehender-Projekte]]
