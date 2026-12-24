@@ -1,4 +1,4 @@
-# 0.6.0: Lizenz, „powered by“-Label, Whitelabel und Module
+# Lizenz, „powered by“-Label und Module
 
 Ab **0.6.0 Pre-Alpha** ist der MGD-Plattform-Builder **dual lizenziert**:
 
@@ -32,26 +32,18 @@ Die Seite `/admin/license` zeigt:
 * das Label
 * den vollständigen Lizenztext aus `MGD-Lizenz.md`
 * die aktuelle Domain
-* den Whitelabel-Status (Lizenznehmer, Projekt, Domains)
 * ob Lizenztext, Label-Code, Label-CSS und Logos unverändert sind
 
-Admins können hier einen Whitelabel-Schlüssel eintragen oder entfernen.
 
 ## Integritätsprüfung
 
-Der Starter vergleicht Prüfsummen (SHA-256) von Lizenztext, Label-Code, Label-CSS und Logos. Wurde etwas verändert und ist keine Whitelabel-Lizenz aktiv, sehen Admins auf jeder Backoffice-Seite einen Warnhinweis. In der Foundation schlägt `mgd-platform template check` (und damit die CI) fehl, wenn ein Template einen abweichenden Lizenztext oder veränderte Label-Dateien enthält.
+Der Starter vergleicht Prüfsummen (SHA-256) von Lizenztext, Label-Code, Label-CSS und Logos. Wurde etwas verändert, sehen Admins auf jeder Backoffice-Seite einen Warnhinweis. In der Foundation schlägt `mgd-platform template check` (und damit die CI) fehl, wenn ein Template einen abweichenden Lizenztext oder veränderte Label-Dateien enthält.
 
 > Offener Quellcode lässt sich immer verändern. Die Prüfung schafft Transparenz und Nachweisbarkeit, die Lizenz regelt, was erlaubt ist.
 
-## Whitelabel-Lizenz
+## Keine Whitelabel-Lizenz
 
-* **500 €, einmalig, pro Projekt bzw. Domain**
-* Nachweis durch einen **digital signierten Lizenzschlüssel** (Ed25519) im Format `MGD1.<Daten>.<Signatur>`
-* Der Schlüssel enthält Projekt-ID, Domains (auch `*.beispiel.de`), Lizenznehmer, Ausstellungsdatum und optional ein Ablaufdatum
-* Eintragen unter **Einstellungen › Lizenz** oder in `config/config.php` unter `license.whitelabel_key`
-* Mit gültigem Schlüssel für die eigene Domain entfällt das Label
-
-Den Kauf wickelt künftig eine eigene Website von Michael Gahn DESIGN ab: https://michael-gahn.de
+Es gibt keine Whitelabel-Lizenz. Label, Lizenzseite und Hinweise auf Michael Gahn DESIGN, michael-gahn.de und theme.michael-gahn.de bleiben.
 
 ## Module
 
@@ -70,7 +62,7 @@ modules/mein-modul/
 * **Kostenpflichtige Module** (`"license": "paid"`) laufen nur mit einem signierten Modul-Schlüssel für die eigene Domain
 * Ein fehlerhaftes Modul wird protokolliert und übersprungen, die Website läuft weiter
 
-**Mitgeliefertes Modul:** `backup` (kostenlos) – verschlüsselte Datenbank- und Dateisicherung mit Download und FTPS-Ziel, Cron-getrieben, Restore per Kommandozeile. Einrichtung, Cron, Sicherheit und Grenzen: [29 · Backup-Modul](30-Backup-Modul.md).
+**Mitgeliefertes Modul:** `backup` (kostenlos) – verschlüsselte Datenbank- und Dateisicherung mit Download und FTPS-Ziel, Cron-getrieben, Restore per Kommandozeile. Einrichtung, Cron, Sicherheit und Grenzen: [30 · Backup-Modul](30-Backup-Modul.md).
 
 Schema: `schema/module-package.schema.json` · Anleitung mit Beispiel: `templates/php-mysql-starter/modules/README.md`
 
